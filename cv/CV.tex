@@ -1,0 +1,92 @@
+% Build: cd cv && pdflatex CV.tex && cp CV.pdf ../pubs/CV.pdf
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage[top=0.75in,bottom=0.65in,left=0.95in,right=0.95in]{geometry}
+\usepackage[normalem]{ulem}
+\usepackage{needspace}
+\usepackage[hidelinks,pdftitle={Tom Koch - CV},pdfauthor={Tom Koch}]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\raggedright\pagestyle{empty}\urlstyle{same}
+\linespread{0.93}\selectfont
+\newcommand{\me}{\textbf{Tom Koch}}
+\newcommand{\sect}[1]{\par\needspace{5\baselineskip}\vspace{13pt}\textbf{#1}\par}
+% \pub{title}{authors}{venue}
+\newcommand{\pub}[3]{\par\needspace{3\baselineskip}\textit{\uline{#1}}. #2.\par #3.\par\vspace{8pt}}
+% \entry{role}{place}{dates}
+\newcommand{\entry}[3]{\par\needspace{3\baselineskip}\textbf{\textit{#1}}#2\hfill\textit{#3}\par}
+\newcommand{\bul}[1]{\par\hangindent=0.7em\hangafter=1 - #1\par}
+\newcommand{\gap}{\vspace{8pt}}
+\begin{document}
+\begin{center}
+\textbf{Thomas (Tom) Koch}\\
+\href{mailto:tak2154@columbia.edu}{tak2154@columbia.edu}\\
+\url{https://tkoch96.github.io/}
+\end{center}
+
+\sect{EDUCATION:}
+\textbf{Columbia University} New York, NY\par
+PhD, Electrical Engineering, May 2024. Advisor: Ethan Katz-Bassett\par
+\textbf{The Cooper Union for the Advancement of Science and Art} New York, NY\par
+Master of Engineering, Electrical Engineering, May 2019. Advisor: Fred Fontaine\par
+\textbf{The Cooper Union for the Advancement of Science and Art} New York, NY\par
+Bachelor of Engineering (summa cum laude) with Math Minor, Electrical Engineering, May 2018\par
+
+\sect{PUBLICATIONS:}
+\pub{SCULPTOR Has Your Back(up Path): Carving Interdomain Routes to Services}{\me; Jiangchen Zhu; Ilgar Mammadov; Ethan Katz-Bassett; Sharad Agarwal}{Proceedings of the USENIX NSDI Conference, 2027. To appear}
+\pub{The New (Pareto) Frontier of Cloud Routing: High Availability, Precise Control, or Configuration Stability -- Choose Two}{Jiangchen Zhu; \me; Ilgar Mammadov; Shuyue Yu; Ethan Katz-Bassett; Kevin Vermeulen; Matt Calder; Italo Cunha}{Proceedings of the ACM CoNEXT Conference, 2025. \textbf{Best Paper Award}}
+\pub{Internet Service Usage and Delivery As Seen From a Residential Network}{Shuyue Yu; \me; Ilgar Mammadov; Hangpu Cao; Gil Zussman; Ethan Katz-Bassett}{Proceedings of the ACM SIGMETRICS Conference, 2025}
+\pub{PAINTER: Ingress Traffic Engineering and Routing for Enterprise Cloud Networks}{\me; Shuyue Yu; Sharad Agarwal; Ryan Beckett; Ethan Katz-Bassett}{Proceedings of the ACM SIGCOMM Conference, 2023}
+\pub{Anycast in Context: A Tale of Two Systems}{\me; Ke Li; Calvin Ardi; Matt Calder; John Heidemann; Ethan Katz-Bassett}{Proceedings of the ACM SIGCOMM Conference, 2021}
+\pub{Towards a Traffic Map of the Internet}{\me; Weifan Jiang; Tao Luo; Petros Gigis; Kevin Vermeulen; Emile Aben; Matt Calder; Ethan Katz-Bassett; Lefteris Manassakis; Georgios Smaragdakis; Narseo Vallina-Rodriguez}{Proceedings of the ACM Workshop on Hot Topics in Networks (HotNets), 2021}
+\pub{Towards Identifying Networks with Internet Clients using Public Data}{Weifan Jiang; Tao Luo; \me; Ethan Katz-Bassett; Matt Calder}{Proceedings of the ACM Internet Measurement Conference (IMC), 2021}
+\pub{Measuring the Network Performance of Google Cloud Platform}{Ricky Mok; Hongyu Zou; Rui Yang; \me; Ethan Katz-Bassett; KC Claffy}{Proceedings of the ACM Internet Measurement Conference (IMC), 2021}
+\pub{Reduce, Reuse, Recycle: Repurposing Existing Measurements to Identify Stale Traceroutes}{Vasileios Giotsas; \me; Elverton Fazzion; Italo Cunha; Matt Calder; Harsha V. Madhyastha; Ethan Katz-Bassett}{Proceedings of the ACM Internet Measurement Conference (IMC), 2020}
+
+\vspace{-8pt}\sect{WORK EXPERIENCE:}
+\entry{Software Engineer,}{ Google Cloud, New York City NY}{Fall 2024-Present}
+\bul{Engineered tests and designs for the Fabric Border Router team, an integral part of Google's global network.}\gap
+\entry{Research Intern,}{ Azure for Operators, Redmond WA}{Spring 2021}
+\bul{Led a research project which investigated optimization of paths from users to Microsoft's global cloud.}\gap
+\entry{Technical Research Intern/Subcontractor,}{ BAE Systems, Burlington MA}{2017-2019}
+\bul{Developed and deployed algorithms which used machine learning to replace wireless DSP components.}
+\bul{Researched and developed methods of applying reinforcement learning to dynamic spectrum scanning.}
+
+\sect{TEACHING EXPERIENCE:}
+\entry{Adjunct Professor}{ ECE 303, The Cooper Union, NY}{Spring 2026, Spring 2027}
+\bul{Instructor for course in Communication Networks. Topics include the layered model of the Internet, networked applications, and the protocols that enable them.}\gap
+\entry{Adjunct Professor}{ CSEE 4119, Columbia University, NY}{Fall 2024}
+\bul{Sole instructor for course in Computer Networks with 45 undergraduate and graduate students. Topics include the layered model of the Internet, networked applications, and the protocols that enable them.}\gap
+\entry{Adjunct Instructor and Teaching Fellow}{ CSEE 4119, Columbia University, NY}{Fall 2023}
+\bul{Sole instructor of record for course in Computer Networks with 30 undergraduate and graduate students. Topics include the layered model of the Internet, networked applications, and the protocols that enable them.}\gap
+\entry{Adjunct Co-Instructor}{ CSEE 4119, Columbia University, NY}{Fall 2022}
+\bul{Taught course in Computer Networks to 80 undergraduate and graduate students. Topics include the layered model of the Internet, networked applications, and the protocols that enable them.}\gap
+\entry{Adjunct Instructor}{ MA224, The Cooper Union, NY}{2019-2025}
+\bul{Sole instructor for courses in Probability Theory and Differential Equations. Class sizes ranged between 10 and 70 students.}\gap
+\entry{Guest Lecture}{ in CSEE 4119, Columbia University, NY}{Spring 2023}\gap
+\entry{Teaching Assistant,}{ Columbia University, NY}{Fall 2020}
+\bul{Directed a course project, managing grading, rubrics, student questions, and student communications.}
+\bul{Held office hours where students asked questions about assignments and concepts.}
+
+\sect{INVITED TALKS:}
+\entry{OARC Conference 35a}{}{September 2021}
+\bul{Suggested next steps to operators based on analysis of root DNS routing performance.}
+
+\sect{PROFESSIONAL SERVICE:}
+\entry{Program Committee: IMC 2026}{}{Fall 2025-Fall 2026}
+\entry{Program Committee and Shadow PC Chair: IMC 2025}{}{Fall 2024-Fall 2025}
+\entry{Program Committee: SIGCOMM Posters and Demos}{}{Spring 2024}
+\entry{Program Committee: TMA Conference}{}{Spring 2024}
+\entry{External Reviewer: IEEE Communications Magazine}{}{Fall 2023}
+\entry{IMC 2022 Columbia Shadow PC Chair}{}{Summer 2022}
+
+\sect{HONORS AND AWARDS:}
+\bul{ACM CoNEXT Best Paper Award 2025}
+\bul{SIGCOMM Dissertation Award Runner-Up 2025}
+\bul{Columbia University Department of Engineering Teaching Fellow 2023}
+\bul{Full Tuition Scholarship 2018}
+\bul{Harry W. Reddick Medal for excellence in Mathematics 2018}
+\bul{Tau Beta Pi Scholar 2017}
+\bul{Half Tuition Scholarship 2014-2018}
+\end{document}
