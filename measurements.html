@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Internet measurements from this research project | Tom Koch</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="What the ICMP echo (ping) probes sent from PEERING prefixes 138.185.230.0/23 are for, who runs them, and how to opt out.">
+	<link rel="canonical" href="https://tkoch96.github.io/measurements.html">
+	<meta name="robots" content="index,follow">
+	<link rel="icon" href="favicon.ico" sizes="32x32">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+	<nav aria-label="Main">
+		<ul>
+			<li><a href="index.html">About</a></li>
+			<li><a href="index.html#work">Publications</a></li>
+			<li><a href="#opt-out">Opt out</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<header id="top">
+			<div>
+				<h1>Internet measurements from this research project</h1>
+				<p>If you found this page in the payload of a ping, it came from an academic measurement study of Internet routing. The probes are harmless and low rate, and you can ask us to stop at any time.</p>
+			</div>
+		</header>
+
+		<section id="what">
+			<h2>What we send</h2>
+			<p><b>Packets.</b> ICMP echo requests (pings), each carrying this page's address as its payload. No other protocol, no connection attempts, no data beyond the ping.</p>
+			<p><b>Sources.</b> Addresses in 138.185.230.0/23, announced through the <a href="https://peering.ee.columbia.edu/" target="_blank">PEERING testbed</a> under the approved experiment "Controlling Ingress Paths" (Columbia University). Replies arrive at a small number of PEERING sites.</p>
+			<p><b>Rate.</b> At most a few packets per second toward any one network, well under a megabit per second in total, a few times per hour while an experiment runs.</p>
+			<p><b>Targets.</b> A few hundred responsive addresses chosen so that each represents a group of users in one network and location, derived from public routing and latency data.</p>
+		</section>
+
+		<section id="why">
+			<h2>Why</h2>
+			<p>Content and cloud providers reach users through many peering connections at each site. We study how a provider can learn which connection its users' traffic enters through when it announces prefixes selectively, and how to choose announcements that keep latency low without overloading links. The pings tell us only the round-trip time and the site that received the reply. Details are in our publications, listed on the <a href="index.html#work">main page</a>.</p>
+		</section>
+
+		<section id="opt-out">
+			<h2>Opt out</h2>
+			<p>Email the address below with the address or prefix you want excluded. It is added to a do-not-probe list that every run applies before it sends anything. No reason is needed, and the exclusion is permanent.</p>
+		</section>
+	</main>
+
+	<footer id="contact">
+		<h2>Contact</h2>
+		<p>Tom Koch, tak2154 (at) columbia (dot) edu</p>
+	</footer>
+</body>
+</html>
